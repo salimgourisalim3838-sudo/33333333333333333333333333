@@ -1,19 +1,2 @@
-#EXTM3U 
-#EXT-X-VERSION:3 
-#EXT-X-MEDIA-SEQUENCE:2325 
-#EXT-X-ALLOW-CACHE:YES 
-#EXT-X-TARGETDURATION:13 
-#EXTINF:9.600000, 
-http://185.227.34.246:80/hls/a5bc1d71d8006d10bc407beaeb8260c6/941422_2325.ts 
-#EXTINF:9.600000, 
-http://185.227.34.246:80/hls/eff9055dad07e4c8fc76f3ff47b70548/941422_2326.ts 
-#EXTINF:9.600000, 
-http://185.227.34.246:80/hls/8365311202ba367e1b29128c4e013c44/941422_2327.ts 
-#EXTINF:12.800000, 
-http://185.227.34.246:80/hls/7e47b1a3883ed1aef259aa36b2ebe0c0/941422_2328.ts 
-#EXTINF:9.600000, 
-http://185.227.34.246:80/hls/9e8d7c5b3576aa1da308b57c5d8349ea/941422_2329.ts 
-#EXTINF:9.600000, 
-http://185.227.34.246:80/hls/5666b436c49f84fabe95cf6c37a8131f/941422_2330.ts
-
-
+#EXTINF:0 tvg-country="FR" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Sport",beIN Sports 2 France
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422&checkedby:iptvcat.net
